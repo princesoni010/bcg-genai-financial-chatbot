@@ -1,0 +1,43 @@
+=== FINANCIAL CHATBOT DEMONSTRATION & TEST RESULTS ===
+
+[Test 1] User: What is Microsoft's total revenue?
+[Test 1] Bot : Microsoft's total revenue in FY 2025 was $281,724 million (up 14.93% YoY from FY 2024).
+
+[Test 2] User: What is Tesla's total revenue?
+[Test 2] Bot : Tesla's total revenue in FY 2025 was $94,827 million (a -2.93% YoY change from FY 2024).
+
+[Test 3] User: What is Apple's total revenue?
+[Test 3] Bot : Apple's total revenue in FY 2025 was $416,161 million (up 6.43% YoY from FY 2024).
+
+[Test 4] User: How has Microsoft's net income changed over the last year?
+[Test 4] Bot : Microsoft's net income increased by $13,696 million (+15.54% YoY), rising from $88,136 million in FY 2024 to $101,832 million in FY 2025.
+
+[Test 5] User: How has Tesla's net income changed over the last year?
+[Test 5] Bot : Tesla's net income decreased by $3,298 million (-46.11% YoY), falling from $7,153 million in FY 2024 to $3,855 million in FY 2025.
+
+[Test 6] User: How has Apple's net income changed over the last year?
+[Test 6] Bot : Apple's net income increased by $18,274 million (+19.5% YoY), rising from $93,736 million in FY 2024 to $112,010 million in FY 2025.
+
+[Test 7] User: What is Microsoft's cash flow from operating activities?
+[Test 7] Bot : Microsoft's cash flow from operating activities in FY 2025 was $136,162 million (+14.86% YoY).
+
+[Test 8] User: What is Tesla's cash flow from operating activities?
+[Test 8] Bot : Tesla's cash flow from operating activities in FY 2025 was $14,747 million (-1.18% YoY).
+
+[Test 9] User: What is Apple's cash flow from operating activities?
+[Test 9] Bot : Apple's cash flow from operating activities in FY 2025 was $111,482 million (-5.73% YoY).
+
+[Test 10] User: What are Microsoft's total assets and liabilities?
+[Test 10] Bot : In FY 2025, Microsoft reported Total Assets of $619,003 million and Total Liabilities of $275,524 million.
+
+[Test 11] User: What are Tesla's total assets and liabilities?
+[Test 11] Bot : In FY 2025, Tesla reported Total Assets of $137,806 million and Total Liabilities of $54,941 million.
+
+[Test 12] User: What are Apple's total assets and liabilities?
+[Test 12] Bot : In FY 2025, Apple reported Total Assets of $359,241 million and Total Liabilities of $285,508 million.
+
+[Test 13] User: Which company had the highest total revenue in 2025?
+[Test 13] Bot : Apple had the highest total revenue in FY 2025 at $416,161 million. Full ranking: Apple ($416,161M), Microsoft ($281,724M), Tesla ($94,827M).
+
+[Test 14] User: What will Apple's stock price be in 2027?
+[Test 14] Bot : Sorry, I can only provide information on predefined queries. Try asking about total revenue, net income changes, operating cash flow, or total assets and liabilities for Microsoft, Tesla, or Apple.
